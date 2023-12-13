@@ -2,7 +2,6 @@
 
 Welcome to the StudentRichardRepository wiki!
 
-https://github.com/MarinusVanDijk/StudentRichardRepository/wiki/Description-of-repository
+[Repository Description](https://github.com/MarinusVanDijk/StudentRichardRepository/wiki/Description-of-repository)
 
-
-
+[[my internal link|internal-ref]]
